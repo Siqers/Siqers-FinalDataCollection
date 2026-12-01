@@ -1,0 +1,2 @@
+$ installed Google Chrome --headless --dump-dom https://qjl.kz/ru/calendar
+exit status: 134; DOM byte count:        0

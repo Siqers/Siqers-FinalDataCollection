@@ -1,0 +1,35 @@
+Tue Dec  1 16:01:38 UTC 2026
+$ python3 -m unittest discover -s tests -v
+3.11.9 (v3.11.9:de54cf5be3, Apr  2 2024, 07:12:50) [Clang 13.0.0 (clang-1300.0.29.30)]
+Pandas 3.0.5
+SQLite 3.45.1
+test_batch_minimum_prevents_writing_csv (test_cleaner.CleanerTest.test_batch_minimum_prevents_writing_csv) ... ok
+test_duplicate_removal_and_accounting (test_cleaner.CleanerTest.test_duplicate_removal_and_accounting) ... ok
+test_field_conversion_and_results (test_cleaner.CleanerTest.test_field_conversion_and_results) ... ok
+test_invalid_scores (test_cleaner.CleanerTest.test_invalid_scores) ... ok
+test_missing_essential_field (test_cleaner.CleanerTest.test_missing_essential_field) ... ok
+test_non_completed_matches (test_cleaner.CleanerTest.test_non_completed_matches) ... ok
+test_stable_identifier (test_cleaner.CleanerTest.test_stable_identifier) ... ok
+test_create_insert_and_repeat (test_loader.LoaderTest.test_create_insert_and_repeat) ... ok
+test_csv_round_trip (test_loader.LoaderTest.test_csv_round_trip) ... ok
+test_transaction_rolls_back_on_invalid_score (test_loader.LoaderTest.test_transaction_rolls_back_on_invalid_score) ... ok
+test_updates_existing_match (test_loader.LoaderTest.test_updates_existing_match) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.032s
+
+OK
+exit status: 0
+
+$ python3 -m unittest discover -s tests -p test_loader.py (INFO logging enabled)
+INFO:src.loader:Rows inserted or updated: 1. SQLite validation: {'total': 1, 'unique': 1, 'missing': 0, 'invalid_scores': 0, 'integrity': 'ok', 'csv_rows_verified': 1}
+INFO:src.loader:Rows inserted or updated: 1. SQLite validation: {'total': 1, 'unique': 1, 'missing': 0, 'invalid_scores': 0, 'integrity': 'ok', 'csv_rows_verified': 1}
+..INFO:src.loader:Rows inserted or updated: 1. SQLite validation: {'total': 1, 'unique': 1, 'missing': 0, 'invalid_scores': 0, 'integrity': 'ok', 'csv_rows_verified': 1}
+.INFO:src.loader:Rows inserted or updated: 1. SQLite validation: {'total': 1, 'unique': 1, 'missing': 0, 'invalid_scores': 0, 'integrity': 'ok', 'csv_rows_verified': 1}
+INFO:src.loader:Rows inserted or updated: 1. SQLite validation: {'total': 1, 'unique': 1, 'missing': 0, 'invalid_scores': 0, 'integrity': 'ok', 'csv_rows_verified': 1}
+.
+----------------------------------------------------------------------
+Ran 4 tests in 0.008s
+
+OK
+exit status: 0

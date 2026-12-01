@@ -1,0 +1,5 @@
+{'raw': 132, 'duplicates': 0, 'invalid': 0, 'missing': 0, 'final': 132}
+Distinct rounds: 22
+Tournaments: ['QJL']
+Seasons: ['2026']
+Date range: 2026-04-18 2026-10-25

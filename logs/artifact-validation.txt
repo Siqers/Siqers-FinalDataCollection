@@ -1,0 +1,6 @@
+compileall exit status: 0
+Title:           QJ League — Automated Kazakhstan Football Data Pipeline
+Author:          Toktagul Yerdaulet and Amankulov Nuraly
+Pages:           8
+PowerPoint XML and relationships valid for 7 slides
+presentation check exit status: 0

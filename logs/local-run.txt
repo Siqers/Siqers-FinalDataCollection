@@ -1,0 +1,8 @@
+2026-12-01 20:54:56,596 INFO __main__ QJ League pipeline started
+2026-12-01 20:54:56,597 ERROR __main__ Pipeline failed after 0.0 seconds
+Traceback (most recent call last):
+  File "/Users/erdaulet/Desktop/Final DC/main.py", line 14, in main
+    scrape()
+  File "/Users/erdaulet/Desktop/Final DC/src/scraper.py", line 133, in scrape
+    raise FileNotFoundError(
+FileNotFoundError: Verified calendar UI profile missing: /Users/erdaulet/Desktop/Final DC/qjl_ui.json. Run python -m src.scraper --inspect --headed and see docs/website_investigation.md.

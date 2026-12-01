@@ -1,0 +1,8 @@
+$ docker compose build airflow-scheduler
+ Image qj-league-airflow:2.11.0 Building 
+failed to update builder last activity time: open /Users/erdaulet/.docker/buildx/activity/.tmp-default244797337: operation not permitted
+
+exit status: 1
+$ docker compose run --rm --no-deps airflow-scheduler dags list-import-errors
+permission denied while trying to connect to the docker API at unix:///Users/erdaulet/.docker/run/docker.sock
+exit status: 1

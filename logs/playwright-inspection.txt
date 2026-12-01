@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/erdaulet/Desktop/Final DC/src/scraper.py", line 187, in <module>
+    scrape(inspection=args.inspect, headed=args.headed)
+  File "/Users/erdaulet/Desktop/Final DC/src/scraper.py", line 141, in scrape
+    from playwright.sync_api import Error, TimeoutError, sync_playwright
+ModuleNotFoundError: No module named 'playwright'

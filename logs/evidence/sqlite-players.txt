@@ -1,0 +1,6 @@
+Production SQLite aggregate checks
+integrity_check
+ok
+total|unique_ids|missing_penalties|missing_detailed_position|missing_xg|missing_xa
+332|332|332|28|0|0
+{'total': 332, 'unique': 332, 'invalid': 0, 'integrity': 'ok', 'csv_rows_verified': 332}

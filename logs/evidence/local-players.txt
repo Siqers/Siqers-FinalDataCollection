@@ -1,0 +1,17 @@
+2026-12-01 21:58:46,925 INFO src.players.scraper Opening https://qjl.kz/ru/players
+2026-12-01 21:58:48,871 INFO src.players.scraper Page 1: 30 rows; penalties column unavailable
+2026-12-01 21:58:50,722 INFO src.players.scraper Page 2: 30 rows; penalties column unavailable
+2026-12-01 21:58:52,667 INFO src.players.scraper Page 3: 30 rows; penalties column unavailable
+2026-12-01 21:58:54,532 INFO src.players.scraper Page 4: 30 rows; penalties column unavailable
+2026-12-01 21:58:56,373 INFO src.players.scraper Page 5: 30 rows; penalties column unavailable
+2026-12-01 21:58:58,241 INFO src.players.scraper Page 6: 30 rows; penalties column unavailable
+2026-12-01 21:59:00,136 INFO src.players.scraper Page 7: 30 rows; penalties column unavailable
+2026-12-01 21:59:01,944 INFO src.players.scraper Page 8: 30 rows; penalties column unavailable
+2026-12-01 21:59:03,754 INFO src.players.scraper Page 9: 30 rows; penalties column unavailable
+2026-12-01 21:59:05,614 INFO src.players.scraper Page 10: 30 rows; penalties column unavailable
+2026-12-01 21:59:07,501 INFO src.players.scraper Page 11: 30 rows; penalties column unavailable
+2026-12-01 21:59:09,258 INFO src.players.scraper Page 12: 2 rows; penalties column unavailable
+2026-12-01 21:59:09,295 INFO src.players.scraper Saved 332 rows from 12 pages in 22.4 seconds
+2026-12-01 21:59:09,618 INFO src.players.cleaner Player cleaning: {'raw': 332, 'duplicates': 0, 'invalid': 0, 'missing': 332, 'final': 332}
+2026-12-01 21:59:09,632 INFO src.players.loader Upserted 332 player rows. SQLite: {'total': 332, 'unique': 332, 'invalid': 0, 'integrity': 'ok', 'csv_rows_verified': 332}
+2026-12-01 21:59:09,632 INFO __main__ Pipeline finished in 22.7 seconds

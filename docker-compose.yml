@@ -1,0 +1,50 @@
+x-airflow: &airflow
+  build: .
+  image: qj-league-airflow:2.11.0
+  environment:
+    AIRFLOW__CORE__EXECUTOR: LocalExecutor
+    AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:${POSTGRES_PASSWORD:?Set in .env}@postgres/airflow
+    AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW_WEBSERVER_SECRET_KEY:?Set in .env}
+    AIRFLOW__SCHEDULER__ENABLE_HEALTH_CHECK: 'true'
+    QJL_PLAYER_ID_KEY: ${QJL_PLAYER_ID_KEY:?Set in .env}
+  volumes:
+    - .:/opt/qjl
+    - ./dags:/opt/airflow/dags:ro
+    - ./logs/airflow:/opt/airflow/logs
+  shm_size: 1gb
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set in .env}
+      POSTGRES_DB: airflow
+    volumes:
+      - metadata:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD, pg_isready, -U, airflow]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+  airflow-init:
+    <<: *airflow
+    command: db migrate
+
+  airflow-scheduler:
+    <<: *airflow
+    command: scheduler
+
+  airflow-webserver:
+    <<: *airflow
+    command: webserver
+    ports:
+      - '127.0.0.1:8080:8080'
+
+volumes:
+  metadata:

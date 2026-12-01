@@ -1,0 +1,37 @@
+Tue Dec  1 16:36:05 UTC 2026
+test_batch_minimum_prevents_writing_csv (test_cleaner.CleanerTest.test_batch_minimum_prevents_writing_csv) ... ok
+test_duplicate_removal_and_accounting (test_cleaner.CleanerTest.test_duplicate_removal_and_accounting) ... ok
+test_field_conversion_and_results (test_cleaner.CleanerTest.test_field_conversion_and_results) ... ok
+test_invalid_scores (test_cleaner.CleanerTest.test_invalid_scores) ... ok
+test_missing_essential_field (test_cleaner.CleanerTest.test_missing_essential_field) ... ok
+test_non_completed_matches (test_cleaner.CleanerTest.test_non_completed_matches) ... ok
+test_stable_identifier (test_cleaner.CleanerTest.test_stable_identifier) ... ok
+test_create_insert_and_repeat (test_loader.LoaderTest.test_create_insert_and_repeat) ... ok
+test_csv_round_trip (test_loader.LoaderTest.test_csv_round_trip) ... ok
+test_transaction_rolls_back_on_invalid_score (test_loader.LoaderTest.test_transaction_rolls_back_on_invalid_score) ... ok
+test_updates_existing_match (test_loader.LoaderTest.test_updates_existing_match) ... ok
+test_csv_and_sqlite_batch (test_players.PlayerTest.test_csv_and_sqlite_batch) ... ok
+test_duplicates_and_threshold (test_players.PlayerTest.test_duplicates_and_threshold) ... ok
+test_identity_is_pseudonymized (test_players.PlayerTest.test_identity_is_pseudonymized) ... ok
+test_numeric_and_missing_fields (test_players.PlayerTest.test_numeric_and_missing_fields) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.037s
+
+OK
+unittest exit: 0
+compileall exit: 0
+compose config exit: 0
+2026-12-01 21:36:06,419 INFO __main__ QJ League pipeline started
+2026-12-01 21:36:06,419 ERROR __main__ Pipeline failed after 0.0 seconds
+Traceback (most recent call last):
+  File "/Users/erdaulet/Desktop/Final DC/main.py", line 14, in main
+    scrape()
+  File "/Users/erdaulet/Desktop/Final DC/src/players/scraper.py", line 59, in scrape
+    from playwright.sync_api import sync_playwright
+ModuleNotFoundError: No module named 'playwright'
+live pipeline exit: 1
+curl: (6) Could not resolve host: qjl.kz
+players DNS check exit: 6
+permission denied while trying to connect to the docker API at unix:///Users/erdaulet/.docker/run/docker.sock
+docker ps exit: 1
